@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# rembg cache (rất quan trọng)
+.u2net
+.u2netp
+.rembg
